@@ -8,6 +8,9 @@ Welcome to the PKSBGCAnalyzer wiki!
 #Extract marker in proteincompositionfile: E
 
 #Example proteincompositionfile
+
 Structuredescription.txt
+
 KS 4
+
 NAD_binding_1 1 E
