@@ -1,0 +1,1 @@
+./PKSBGCanalyzerV1.sh GCF_000224925.1_ASM22492v1_protein.faa GCF_000224925.1_ASM22492v1_PKSFinderOutput structuredescription.txt Newfolder PfamA.hmm S
