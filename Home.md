@@ -12,4 +12,4 @@ Welcome to the PKSBGCAnalyzer wiki!
 Structuredescription.txt
 
 KS 6 
-Aminotran_1_2 1 E
+Aminotran_1_2 2 E
