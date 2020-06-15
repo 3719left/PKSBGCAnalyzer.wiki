@@ -11,6 +11,5 @@ Welcome to the PKSBGCAnalyzer wiki!
 
 Structuredescription.txt
 
-KS 4
-
-NAD_binding_1 1 E
+KS 6 
+Aminotran_1_2 1 E
